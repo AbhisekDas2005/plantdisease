@@ -1,0 +1,5 @@
+test/
+valid/
+train/
+.ipynb_checkpoints/
+Train_plant_disease.zip
